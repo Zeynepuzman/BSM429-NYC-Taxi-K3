@@ -63,14 +63,8 @@ Power BI raporunu açmak için `powerbi/` altındaki `.pbix` dosyasını Power B
 - [NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) – Yellow Taxi, Aralık 2025 ve Taxi Zone Lookup
 - Ham veri bu depoda bulunmaz; defter çalışırken TLC'den indirilir.
 
-## Proje hakkında
-
-Bu çalışma Sakarya Üniversitesi BSM 429 Veri Madenciliği dersi kapsamında bir ekip projesi olarak hazırlanmıştır.
 
 ## Sınırlılıklar
 
 Tek aylık veri, eğitim döneminde resmi tatil bulunmaması, robust olmayan Z-Score ve takvim eşleşmesinin bağımsız doğrulama olmaması başlıca sınırlılıklardır. Ayrıntılar raporun 10.2 bölümündedir. Bu çalışma akademik bir karar destek prototipidir.
 
-## Yapay zekâ kullanımı
-
-Proje sürecinde ChatGPT ve Claude; kod geliştirme, hata ayıklama, analiz ve dokümantasyon desteği için kullanılmıştır. Kodlar ekip tarafından gerçek TLC verisiyle çalıştırılmış, sonuçlar ekip tarafından doğrulanmıştır.
