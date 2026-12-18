@@ -1,0 +1,20 @@
+# Ham veri (defter TLC'den kendisi indirir)
+*.parquet
+data/raw/
+
+# Jupyter / Python geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Office geçici ve kilit dosyaları
+~$*
+*.tmp
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Teslim için hazırlanan ZIP paketleri
+BSM429_K3_Grup_*.zip
